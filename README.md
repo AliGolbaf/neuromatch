@@ -12,13 +12,13 @@ The project aims to establish an end-to-end pipeline that transforms volumetric 
 
 NeuroMatch is developed as part of an educational video series on **The Computational Lab**, covering the theoretical foundations, practical implementation and experimental evaluation of the framework.
 
-**YouTube channel:** [The Computational Lab](https://www.youtube.com/@TheComputationalLab)
+**YouTube Channel:** [The Computational Lab](https://www.youtube.com/@TheComputationalLab)
 
-### Development Roadmap
+### Episodes and Development Roadmap
 
 | Episode | Topic | Status |
 |---|---|---|
-| 01 | 3D U-Net Modelling in PyTorch | Published |
+| 01 | [3D U-Net Modelling from Scratch in PyTorch](https://www.youtube.com/watch?v=QWJipuuiMGs) | Published |
 | 02 | MRI Data Preparation and Visualisation | In development |
 | 03 | MRI Preprocessing | Planned |
 | 04 | Brain Tumour Segmentation Training | Planned |
@@ -49,7 +49,7 @@ flowchart TD
     G --> H[Evaluation and Visualisation]
 ```
 
-## Technologies
+## Technical Stack
 
 - **Deep Learning:** Python, PyTorch
 - **Medical Image Analysis:** TorchIO, NiBabel, SimpleITK
