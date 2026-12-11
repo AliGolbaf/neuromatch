@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.spyproject/
+.spyderproject/
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Medical imaging datasets
+datasets/
+data/raw/
+data/processed/
+*.nii
+*.nii.gz
+*.dcm
+*.nrrd
+*.mha
+*.mhd
+
+# Trained models and checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Experimental outputs
+outputs/
+results/
+logs/
+
+# Database credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
