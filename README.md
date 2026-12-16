@@ -19,7 +19,7 @@ NeuroMatch is developed as part of an educational video series on **The Computat
 | Episode | Topic | Status |
 |---|---|---|
 | 01 | [3D U-Net Modelling from Scratch in PyTorch](https://www.youtube.com/watch?v=QWJipuuiMGs) | Published |
-| 02 | 3D MRI Data Preparation, Preprocessing and Augmentation | Code available; video pending |
+| 02 | [3D MRI Data Preparation, Preprocessing and Augmentation](https://www.youtube.com/watch?v=GEHNVmE7hQs&t=1418s) | Published |
 | 03 | Brain Tumour Segmentation Training | Planned |
 | 04 | Segmentation Evaluation | Planned |
 | 05 | Quantitative Imaging and Radiomics | Planned |
