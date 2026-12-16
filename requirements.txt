@@ -1,1 +1,6 @@
 torch
+torchio
+numpy
+pandas
+scikit-learn
+matplotlib
