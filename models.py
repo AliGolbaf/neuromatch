@@ -2,7 +2,7 @@
 """
 NeuroMatch: An AI-powered quantitative 3D brain tumour retrieval system using PostgreSQL
 
-@Written by: Ali Golbaf
+Written by: Ali Golbaf
 """
 
 ################################################################################

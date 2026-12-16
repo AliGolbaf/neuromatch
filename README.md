@@ -19,15 +19,14 @@ NeuroMatch is developed as part of an educational video series on **The Computat
 | Episode | Topic | Status |
 |---|---|---|
 | 01 | [3D U-Net Modelling from Scratch in PyTorch](https://www.youtube.com/watch?v=QWJipuuiMGs) | Published |
-| 02 | MRI Data Preparation and Visualisation | In development |
-| 03 | MRI Preprocessing | Planned |
-| 04 | Brain Tumour Segmentation Training | Planned |
-| 05 | Segmentation Evaluation | Planned |
-| 06 | Quantitative Imaging and Radiomics | Planned |
-| 07 | Deep Learning Feature Extraction | Planned |
-| 08 | PostgreSQL Database Design and Integration | Planned |
-| 09 | Similarity-Based Medical Image Retrieval | Planned |
-| 10 | Interactive Application Development | Planned |
+| 02 | 3D MRI Data Preparation, Preprocessing and Augmentation | Code available; video pending |
+| 03 | Brain Tumour Segmentation Training | Planned |
+| 04 | Segmentation Evaluation | Planned |
+| 05 | Quantitative Imaging and Radiomics | Planned |
+| 06 | Deep Learning Feature Extraction | Planned |
+| 07 | PostgreSQL Database Design and Integration | Planned |
+| 08 | Similarity-Based Medical Image Retrieval | Planned |
+| 09 | Interactive Application Development | Planned |
 
 ## Motivation
 
@@ -52,10 +51,53 @@ flowchart TD
 ## Technical Stack
 
 - **Deep Learning:** Python, PyTorch
+- **Data Handling and Cross-Validation:** pandas, scikit-learn
 - **Medical Image Analysis:** TorchIO, NiBabel, SimpleITK
 - **Quantitative Imaging:** NumPy, PyRadiomics
 - **Database and Retrieval:** PostgreSQL, pgvector
 - **Visualisation:** Matplotlib
+
+## Current Implementation — Episode 2
+
+- Loading and structuring multimodal MRI data and segmentation masks with TorchIO.
+- MRI preprocessing: canonical orientation, centre cropping or padding, isotropic resampling to 1.5 mm and Z-score intensity normalisation.
+- Custom PyTorch dataset and BraTS segmentation label remapping (0, 1, 2, 4 to 0, 1, 2, 3).
+- MRI and segmentation visualisation.
+- Spatial and intensity augmentation applied to training subjects only.
+- Five-fold subject-level cross-validation stratified by glioma grade.
+
+The current implementation prepares training and validation datasets for each fold. DataLoader construction, model optimisation and evaluation are planned for subsequent development.
+
+## Repository Structure
+
+| File | Purpose |
+|---|---|
+| `models.py` | 3D U-Net architecture |
+| `main_code.py` | Dataset configuration and cross-validation |
+| `data_loader.py` | Custom PyTorch dataset |
+| `utils.py` | Data loading, preprocessing, augmentation and label conversion |
+| `visualisation.py` | MRI and segmentation visualisation |
+| `requirements.txt` | Current Python dependencies |
+
+## Getting Started
+
+Install the dependencies in your Python environment:
+
+```bash
+pip install -r requirements.txt
+```
+
+For GPU acceleration, install the appropriate CUDA-compatible PyTorch build for your system using the [official PyTorch installation instructions](https://pytorch.org/get-started/locally/).
+
+Obtain BraTS 2020 through its official data access channels. Update `path_to_images` and `path_to_clinical_data` in `main_code.py` to point to your local training image directory and `name_mapping.csv`, respectively. The current loader expects subject folders with uncompressed `.nii` files.
+
+Run the data preparation script from the repository directory:
+
+```bash
+python main_code.py
+```
+
+This constructs the fold-specific datasets; MRI loading and transformations occur when samples are accessed. Model training is not yet implemented.
 
 ## Dataset
 
